@@ -3,5 +3,9 @@
   "Assemblies": [
     "QM_InstantResearch.dll"
   ],
-  "Dependencies": []
+  "Dependencies": [],
+  "SteamTags": [
+    "1.0",
+    "Quality of Life"
+  ]
 }
